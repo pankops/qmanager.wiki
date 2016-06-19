@@ -1,1 +1,1 @@
-QManager website http://qmanagerapp.azurewebsites.net/
+QManager website http://qmanagerapp.azurewebsites.net/Login
