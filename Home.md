@@ -1,0 +1,1 @@
+QManager website http://qmanagerapp.azurewebsites.net/
